@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation</title>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400&display=swap)" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      color: #2c2c2c;
+      background: linear-gradient(135deg, #fdfcfb 0%, #f5f0e8 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .header {
+      margin-bottom: 50px;
+    }
+
+    .names {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 8vw, 4.5rem);
+      font-weight: 600;
+      color: #5c4a3d;
+      letter-spacing: 0.05em;
+      line-height: 1.2;
+    }
+
+    .ampersand {
+      font-weight: 400;
+      color: #b8a089;
+      display: block;
+      font-size: 0.6em;
+      margin: 10px 0;
+    }
+
+    .tagline {
+      font-size: 0.9rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #8a7968;
+      margin-top: 30px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: #c9b99a;
+      margin: 40px auto;
+    }
+
+    .details {
+      margin: 40px 0;
+    }
+
+    .date {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: #5c4a3d;
+      margin-bottom: 15px;
+    }
+
+    .venue {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #6b5d4d;
+    }
+
+    .venue-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .schedule {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      margin: 50px 0;
+      flex-wrap: wrap;
+    }
+
+    .event {
+      text-align: center;
+    }
+
+    .event-time {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      color: #5c4a3d;
+    }
+
+    .event-name {
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #8a7968;
+      margin-top: 5px;
+    }
+
+    .rsvp-section {
+      background: white;
+      padding: 50px 40px;
+      border-radius: 4px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      margin: 50px 0;
+    }
+
+    .rsvp-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: #5c4a3d;
+      margin-bottom: 10px;
+    }
+
+    .rsvp-subtitle {
+      font-size: 0.85rem;
+      color: #8a7968;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #8a7968;
+      margin-bottom: 8px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #e0d8ce;
+      border-radius: 3px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.95rem;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #b8a089;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .btn {
+      background: #5c4a3d;
+      color: white;
+      padding: 15px 50px;
+      border: none;
+      border-radius: 3px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #4a3a2f;
+    }
+
+    .footer {
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #8a7968;
+    }
+
+    .hashtag {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      color: #b8a089;
+      margin-top: 15px;
+    }
+
+    @media (max-width: 600px) {
+      .schedule {
+        gap: 30px;
+      }
+      .rsvp-section {
+        padding: 35px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="names">
+        Sarah
+        <span class="ampersand">&</span>
+        Michael
+      </h1>
+      <p class="tagline">Request the pleasure of your company</p>
+    </header>
+
+    <div class="divider"></div>
+
+    <section class="details">
+      <p class="date">Saturday, September 14, 2025</p>
+      <div class="venue">
+        <p class="venue-name">The Garden Estate</p>
+        <p>1234 Oak Lane<br>Napa Valley, California</p>
+      </div>
+    </section>
+
+    <section class="schedule">
+      <div class="event">
+        <p class="event-time">4:00 PM</p>
+        <p class="event-name">Ceremony</p>
+      </div>
+      <div class="event">
+        <p class="event-time">5:30 PM</p>
+        <p class="event-name">Cocktails</p>
+      </div>
+      <div class="event">
+        <p class="event-time">7:00 PM</p>
+        <p class="event-name">Reception</p>
+      </div>
+    </section>
+
+    <section class="rsvp-section">
+      <h2 class="rsvp-title">RSVP</h2>
+      <p class="rsvp-subtitle">Kindly respond by August 1, 2025</p>
+      
+      <form action="[formspree.io](https://formspree.io/f/YOUR_FORM_ID)" method="POST">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="attendance">Will you attend?</label>
+          <select id="attendance" name="attendance" required>
+            <option value="">Please select</option>
+            <option value="yes">Joyfully accepts</option>
+            <option value="no">Regretfully declines</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="guests">Number of guests</label>
+          <select id="guests" name="guests">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="dietary">Dietary restrictions</label>
+          <textarea id="dietary" name="dietary" placeholder="Please let us know of any allergies or dietary requirements"></textarea>
+        </div>
+        
+        <button type="submit" class="btn">Send RSVP</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>We can't wait to celebrate with you!</p>
+      <p class="hashtag">#SarahAndMichael2025</p>
+    </footer>
+  </div>
+</body>
+</html>
